@@ -8,10 +8,6 @@ void patch(char* ds) {
         std::filesystem::copy(ds, strDsPath);
     printf("Input file: %s\nPatching...\n", ds);
     char* functions[] = { (char*)"_ExportFunc@0" };
-    if (!std::filesystem::exists("C:\\BYOND\\BYONDHook.dll")) {
-        printf("Error: C:\\BYOND\\BYONDHook.dll not found!\n");
-        return;
-    }
     pe.addImport((char*)"hourai.dll", functions, 1);
     pe.addSection((char*)".dspatch", 0x1000, false);
     if (pe.saveToFile(ds))
