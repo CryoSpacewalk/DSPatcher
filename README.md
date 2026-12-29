@@ -18,6 +18,4 @@ The result is `DSPatcher\Release\DSPatcher.exe`.
 
 DSPatcher was written by Lyut as part of [Lyut/BYONDHook](https://github.com/Lyut/BYONDHook) (MIT, see LICENSE). This history keeps only the DSPatcher parts of that repository, up to its commit `1ee3c73`, followed by the changes that lead to the `DSPatcher.exe` built on 2025-05-13. Commit hashes mentioned in messages refer to the original repository.
 
-Built with MSVC 14.43, this source reproduces that exe byte for byte, apart from the build date and debug IDs that the linker generates on every build.
-
 The `PEFile` class is by MohammadHi of Team AT4RE (2008).
